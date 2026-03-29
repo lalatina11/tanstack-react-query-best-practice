@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres
+    container_name: next_pg
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: next_pg
+    ports:
+      - "5432:5432"
